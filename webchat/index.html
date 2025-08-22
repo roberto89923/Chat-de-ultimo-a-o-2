@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat de Ultimo Año</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+     <!-- Firebase App (the core Firebase SDK) -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <!-- Firebase Firestore -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+<header>
+    <h1>Chat de Ultimo Año</h1>   
+    <button onclick="logoutUser()" id ="logout-btn">Cerrar Sesion</button>                                                          
+</header>
+
+<div id="user-modal" class="modal">
+    <div class="modal-content">
+        <h2>Bienvenido, por favor ingresa tu nombre</h2>
+        <input type="text" id="username-input" placeholder="Tu nombre........" autocomplete="off" >
+        <h3>Elige tu Avatar</h3>
+        <div id="avatar-options">
+            <img src="./assets/img/1h.png" alt="Avatar 1" class="avatar-option">
+            <img src="./assets/img/1m.png" alt="Avatar 2" class="avatar-option">
+            <img src="./assets/img/2h.jpg" alt="Avatar 3" class="avatar-option">
+            <img src="./assets/img/2m.png" alt="Avatar 4" class="avatar-option">
+            <img src="./assets/img/3h.jpg" alt="Avatar 5" class="avatar-option">
+            <img src="./assets/img/3m.jpg" alt="Avatar 6" class="avatar-option">
+        </div>
+        <button id="start-chat-btn" disabled>Entra al Chat</button>
+    </div>
+</div>
+
+<main id="chat-container" style="display: none;">
+    <div id ="messages"></div>
+   <div id="input-area">
+  <div class="input-wrapper">
+    <input type="text" id="message-input" placeholder="Escribe tu mensaje..." />
+    <button id="send-btn">Enviar</button>
+  </div>
+</div>
+</main>
+
+<script src="./assets/js/app.js"></script>
+
+</body>
+</html>
